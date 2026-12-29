@@ -1,0 +1,353 @@
+{
+  "framework_version": "0.11.2",
+  "tools": [
+    "claude",
+    "kilo"
+  ],
+  "profiles": [
+    {
+      "id": "backend/python-fastapi",
+      "version": "0.1.0",
+      "source": "builtin"
+    },
+    {
+      "id": "database/postgresql",
+      "version": "0.1.0",
+      "source": "builtin"
+    },
+    {
+      "id": "rigor/standard",
+      "version": "0.1.0",
+      "source": "builtin"
+    },
+    {
+      "id": "delivery/continuous",
+      "version": "0.1.0",
+      "source": "builtin"
+    }
+  ],
+  "profile_dirs": [],
+  "managed": [
+    ".agents/skills/adopt/SKILL.md",
+    ".agents/skills/amend/SKILL.md",
+    ".agents/skills/build/SKILL.md",
+    ".agents/skills/decide/SKILL.md",
+    ".agents/skills/domain/SKILL.md",
+    ".agents/skills/fix/SKILL.md",
+    ".agents/skills/frame/SKILL.md",
+    ".agents/skills/handoff/SKILL.md",
+    ".agents/skills/integrate/SKILL.md",
+    ".agents/skills/plan/SKILL.md",
+    ".agents/skills/reprofile/SKILL.md",
+    ".agents/skills/retro/SKILL.md",
+    ".agents/skills/review/SKILL.md",
+    ".agents/skills/run/SKILL.md",
+    ".agents/skills/ship/SKILL.md",
+    ".agents/skills/skeleton/SKILL.md",
+    ".agents/skills/spec/SKILL.md",
+    ".agents/skills/tidy/SKILL.md",
+    ".claude/agents/builder.md",
+    ".claude/agents/reviewer.md",
+    ".claude/agents/security-reviewer.md",
+    ".claude/agents/ux-verifier.md",
+    ".claude/skills/adopt/SKILL.md",
+    ".claude/skills/amend/SKILL.md",
+    ".claude/skills/build/SKILL.md",
+    ".claude/skills/decide/SKILL.md",
+    ".claude/skills/domain/SKILL.md",
+    ".claude/skills/fix/SKILL.md",
+    ".claude/skills/frame/SKILL.md",
+    ".claude/skills/handoff/SKILL.md",
+    ".claude/skills/integrate/SKILL.md",
+    ".claude/skills/plan/SKILL.md",
+    ".claude/skills/reprofile/SKILL.md",
+    ".claude/skills/retro/SKILL.md",
+    ".claude/skills/review/SKILL.md",
+    ".claude/skills/run/SKILL.md",
+    ".claude/skills/ship/SKILL.md",
+    ".claude/skills/skeleton/SKILL.md",
+    ".claude/skills/spec/SKILL.md",
+    ".claude/skills/tidy/SKILL.md",
+    ".kilo/agents/builder.md",
+    ".kilo/agents/reviewer.md",
+    ".kilo/agents/security-reviewer.md",
+    ".kilo/agents/ux-verifier.md",
+    ".lintel/.gitattributes",
+    ".lintel/LICENSE",
+    ".lintel/README.md",
+    ".lintel/catalogue.md",
+    ".lintel/lifecycle.md",
+    ".lintel/profiles/backend-python-fastapi.md",
+    ".lintel/profiles/database-postgresql.md",
+    ".lintel/profiles/delivery-continuous.md",
+    ".lintel/profiles/rigor-standard.md",
+    ".lintel/templates/docs/reviews/review.md",
+    ".lintel/templates/docs/spec/README.md",
+    ".lintel/templates/docs/spec/area.md",
+    ".lintel/tool-settings/claude.json",
+    ".lintel/tool-settings/kilo.json",
+    ".lintel/tools/change_size.py",
+    ".lintel/tools/check.py",
+    ".lintel/tools/docs_check.py",
+    ".lintel/tools/py_docs.py",
+    ".lintel/tools/status.py",
+    ".lintel/tools/stop_check.py",
+    ".lintel/tools/test_guard.py"
+  ],
+  "sha256": {
+    ".agents/skills/adopt/SKILL.md": "65f796f4ea646e212f3daad1b4e1cadc5096e5f8ae1fc52f1afd0f5e358df7c0",
+    ".agents/skills/amend/SKILL.md": "69f7f2902893b50fc9f5fc944e34183cadcaf4aa37701983114fc14c55cf917d",
+    ".agents/skills/build/SKILL.md": "65bee160133c7eb3adbfe6895f150303c9053be9ca45ea97ffb06fb829ab1b1d",
+    ".agents/skills/decide/SKILL.md": "c0df2768d19208434b09712f8ee7ec0671a36a15a3a490457491432e80b226f0",
+    ".agents/skills/domain/SKILL.md": "0fa1a7b6e7a7c2bcb1d964845b5e6f7dcf0815b41612603553034729d4af6a59",
+    ".agents/skills/fix/SKILL.md": "dece9ec8e0800c2dbe34b947be498b86fb7306efc62ac3d321abb381239165fc",
+    ".agents/skills/frame/SKILL.md": "61361749e144e4a876b5537c2eca900dc76cdf853008b1546bb6790b5d68c035",
+    ".agents/skills/handoff/SKILL.md": "8f59d9a09a629296321ea96fa443548d42a1295a7480e01ffd674a67aa6f0391",
+    ".agents/skills/integrate/SKILL.md": "7206806b0a7ec0f06bed7417f19d1fcf6a4333a35e0e8c9c8c610d95d89a27c9",
+    ".agents/skills/plan/SKILL.md": "886a68109805127b8905a75bea129403e1d670deaaa28c025e6b2f6d85e88eeb",
+    ".agents/skills/reprofile/SKILL.md": "cb0cbb8cd8acaf1ee037e64b41ce5cd5c3f7f53d7faf4b0f6b37b89913c9c4e4",
+    ".agents/skills/retro/SKILL.md": "7dff07d95da31a58ba1383d2ba64dccb3ec58c59021cfb4d36044c2eb21295f3",
+    ".agents/skills/review/SKILL.md": "cb6223b833438ac8ea6f842617cc9e8bd6e73b4dc3030c1afc6abe1bee8dadfa",
+    ".agents/skills/run/SKILL.md": "eb80570808d0d8a479eebcd3d8e243774af48b974725b0fd83ce93fef13a5590",
+    ".agents/skills/ship/SKILL.md": "dfc5769b23bb1aa5ed9a4fc632897b1a8e20b9572d9585a005f988e9ecbe9609",
+    ".agents/skills/skeleton/SKILL.md": "16c9e9970c8019c0af09251b3862f700d4b034b06a693185bda8adac3709165e",
+    ".agents/skills/spec/SKILL.md": "ab620980e30164634e34c7bdc81c09622af80f27e5a4582dc7afea63d3af02f9",
+    ".agents/skills/tidy/SKILL.md": "6c87b1341a2aad885640e06e59b904b723355c67c7fd2d0eb6d4e360e8789e33",
+    ".claude/agents/builder.md": "b87b3b1be7e21c3e83139430e986beca038fff28232973b66a5fd21f3de31846",
+    ".claude/agents/reviewer.md": "a581f84a9dd4be38a179dea5815ba19866f61e2b6db4d18e72ff7ab64b1c1cfb",
+    ".claude/agents/security-reviewer.md": "5e3119f21346260d0612609ffa276f9ffedc5838902d04228345490657b06a5f",
+    ".claude/agents/ux-verifier.md": "e2eb495b36069718a16e8bd69142dd17bac120083e5a732789b325ff9f5ed6c5",
+    ".claude/skills/adopt/SKILL.md": "65f796f4ea646e212f3daad1b4e1cadc5096e5f8ae1fc52f1afd0f5e358df7c0",
+    ".claude/skills/amend/SKILL.md": "69f7f2902893b50fc9f5fc944e34183cadcaf4aa37701983114fc14c55cf917d",
+    ".claude/skills/build/SKILL.md": "65bee160133c7eb3adbfe6895f150303c9053be9ca45ea97ffb06fb829ab1b1d",
+    ".claude/skills/decide/SKILL.md": "c0df2768d19208434b09712f8ee7ec0671a36a15a3a490457491432e80b226f0",
+    ".claude/skills/domain/SKILL.md": "0fa1a7b6e7a7c2bcb1d964845b5e6f7dcf0815b41612603553034729d4af6a59",
+    ".claude/skills/fix/SKILL.md": "dece9ec8e0800c2dbe34b947be498b86fb7306efc62ac3d321abb381239165fc",
+    ".claude/skills/frame/SKILL.md": "61361749e144e4a876b5537c2eca900dc76cdf853008b1546bb6790b5d68c035",
+    ".claude/skills/handoff/SKILL.md": "8f59d9a09a629296321ea96fa443548d42a1295a7480e01ffd674a67aa6f0391",
+    ".claude/skills/integrate/SKILL.md": "7206806b0a7ec0f06bed7417f19d1fcf6a4333a35e0e8c9c8c610d95d89a27c9",
+    ".claude/skills/plan/SKILL.md": "886a68109805127b8905a75bea129403e1d670deaaa28c025e6b2f6d85e88eeb",
+    ".claude/skills/reprofile/SKILL.md": "cb0cbb8cd8acaf1ee037e64b41ce5cd5c3f7f53d7faf4b0f6b37b89913c9c4e4",
+    ".claude/skills/retro/SKILL.md": "7dff07d95da31a58ba1383d2ba64dccb3ec58c59021cfb4d36044c2eb21295f3",
+    ".claude/skills/review/SKILL.md": "cb6223b833438ac8ea6f842617cc9e8bd6e73b4dc3030c1afc6abe1bee8dadfa",
+    ".claude/skills/run/SKILL.md": "eb80570808d0d8a479eebcd3d8e243774af48b974725b0fd83ce93fef13a5590",
+    ".claude/skills/ship/SKILL.md": "dfc5769b23bb1aa5ed9a4fc632897b1a8e20b9572d9585a005f988e9ecbe9609",
+    ".claude/skills/skeleton/SKILL.md": "16c9e9970c8019c0af09251b3862f700d4b034b06a693185bda8adac3709165e",
+    ".claude/skills/spec/SKILL.md": "ab620980e30164634e34c7bdc81c09622af80f27e5a4582dc7afea63d3af02f9",
+    ".claude/skills/tidy/SKILL.md": "6c87b1341a2aad885640e06e59b904b723355c67c7fd2d0eb6d4e360e8789e33",
+    ".kilo/agents/builder.md": "944ae43e89fa3e0ff4f7a3419971caadd2da4206bff0201c08170052832b278e",
+    ".kilo/agents/reviewer.md": "f6130f6010ee69f6280c172b5b1d6699e18324698529172abfbbc14c52c2dd60",
+    ".kilo/agents/security-reviewer.md": "1b62b38ea3d1a78b0eb68a30cf49ff61625f772cc052b94e5a8b32fab46caf7f",
+    ".kilo/agents/ux-verifier.md": "226d413d91e39d4a3952d90e4e6b7cda3eb5ecd355af57c32b04fdc725e3d5c3",
+    ".lintel/.gitattributes": "55e6666abbcd12a89104e1c67259692a6f749cbe82f2ee2d06eed2126edf8fe1",
+    ".lintel/LICENSE": "137e0f85683545f6ae7c0c67a1bbd3a71f4ef302ba25a6347ab9a53197458136",
+    ".lintel/README.md": "8c91b779bfee41cc4017bec9760d6e07af6aa447ae22023d60e92f2788e8c13c",
+    ".lintel/catalogue.md": "fa8d0c2e7c495faa608bccd5a8257692e00eb95cacdad6336571423a5d921481",
+    ".lintel/lifecycle.md": "b6ff25e0e6ea4c1aaac34a03f01b78322c4ee856e16136c0708a22c44e8e0581",
+    ".lintel/profiles/backend-python-fastapi.md": "9be698da7ce5c751eb877e2307a204270c360d68d7f15d117b8410f07ca9bf45",
+    ".lintel/profiles/database-postgresql.md": "e25aa971a959e5bbdd1af53458e7d418f6e08c187c127af9beffc1f0cce51008",
+    ".lintel/profiles/delivery-continuous.md": "5b2ab27d63190b849a6c48edec4238c5bac923e01c108820405802925e0d3b61",
+    ".lintel/profiles/rigor-standard.md": "c7ed31c51702b638783ce31a190f66a56a9089cfc09cfca570380508442dd7d2",
+    ".lintel/templates/docs/reviews/review.md": "e5268e7231453a690951f78644fd996f1a4a75dc79dca77dc102753e67b1de65",
+    ".lintel/templates/docs/spec/README.md": "2a3f9c88dd004a02abb0e25a943cbad7fceffa0dca997eb90f1d4d459046a436",
+    ".lintel/templates/docs/spec/area.md": "f2e06cfa157711b5673f735259a467159c16573930615791a13685daeaad530f",
+    ".lintel/tool-settings/claude.json": "de6199fa3277cc542a501977828bd056378e081a0ba18822f4c263da7475b617",
+    ".lintel/tool-settings/kilo.json": "cc5197627323658494c41a1699e4e68179c94c3c6a108a936a21cb56c27b2c1c",
+    ".lintel/tools/change_size.py": "efa3e471c0f7e4cc7e6e67ac2785074763575ef1dea2932e76271bc5964a0208",
+    ".lintel/tools/check.py": "fc147674602d646143630c0eed1ed2bb22aacf1f8d25247c40ad4bfbb5728894",
+    ".lintel/tools/docs_check.py": "7adf35ca6c3f4c57f35932719ea5bc166e8b2ae92ee5a673b533ddcc41dbeed4",
+    ".lintel/tools/py_docs.py": "604b74dfb63ac7d7078ea83324f09f500169c623234d87393450627e3d5e841d",
+    ".lintel/tools/status.py": "36fdcc01126539440dd04210088f4e25a8fd2152ffbc355cad11bb037d87d059",
+    ".lintel/tools/stop_check.py": "2f55b8efc8814922e0a82f55a219109c9dab0af76d77ce57b36bea7a20de8bc3",
+    ".lintel/tools/test_guard.py": "82873bae30f228c3925f55699add30818d89c523bc00f0076eea767664082fc0"
+  },
+  "required_settings": {
+    ".claude/settings.json": {
+      "reference": ".lintel/tool-settings/claude.json",
+      "rules": [
+        {
+          "at": [
+            "permissions",
+            "deny"
+          ],
+          "has": "Edit(./.lintel/**)",
+          "say": "deny Edit(./.lintel/**)"
+        },
+        {
+          "at": [
+            "permissions",
+            "deny"
+          ],
+          "has": "Read(./.env)",
+          "say": "deny Read(./.env)"
+        },
+        {
+          "at": [
+            "permissions",
+            "deny"
+          ],
+          "has": "Read(./.env.local)",
+          "say": "deny Read(./.env.local)"
+        },
+        {
+          "at": [
+            "permissions",
+            "deny"
+          ],
+          "has": "Read(./secrets/**)",
+          "say": "deny Read(./secrets/**)"
+        },
+        {
+          "at": [
+            "permissions",
+            "deny"
+          ],
+          "has": "Bash(git commit *--no-verify*)",
+          "say": "deny Bash(git commit *--no-verify*)"
+        },
+        {
+          "at": [
+            "permissions",
+            "ask"
+          ],
+          "has": "Edit(./.github/workflows/**)",
+          "say": "ask before Edit(./.github/workflows/**)"
+        },
+        {
+          "at": [
+            "permissions",
+            "ask"
+          ],
+          "has": "Edit(./.gitlab-ci.yml)",
+          "say": "ask before Edit(./.gitlab-ci.yml)"
+        },
+        {
+          "at": [
+            "permissions",
+            "ask"
+          ],
+          "has": "Edit(./bitbucket-pipelines.yml)",
+          "say": "ask before Edit(./bitbucket-pipelines.yml)"
+        },
+        {
+          "at": [
+            "permissions",
+            "ask"
+          ],
+          "has": "Edit(./Jenkinsfile)",
+          "say": "ask before Edit(./Jenkinsfile)"
+        },
+        {
+          "at": [
+            "permissions",
+            "ask"
+          ],
+          "has": "Edit(./.claude/settings.json)",
+          "say": "ask before Edit(./.claude/settings.json)"
+        },
+        {
+          "at": [
+            "hooks",
+            "Stop"
+          ],
+          "mentions": ".lintel/tools/stop_check.py",
+          "say": "Stop hook running .lintel/tools/stop_check.py"
+        },
+        {
+          "at": [
+            "hooks",
+            "SubagentStop"
+          ],
+          "mentions": ".lintel/tools/stop_check.py",
+          "say": "SubagentStop hook running .lintel/tools/stop_check.py"
+        }
+      ]
+    },
+    "kilo.jsonc": {
+      "reference": ".lintel/tool-settings/kilo.json",
+      "rules": [
+        {
+          "at": [
+            "permission",
+            "edit",
+            ".lintel/**"
+          ],
+          "is": "deny",
+          "say": "deny edit of .lintel/**"
+        },
+        {
+          "at": [
+            "permission",
+            "edit",
+            ".github/workflows/**"
+          ],
+          "is": "ask",
+          "say": "ask edit of .github/workflows/**"
+        },
+        {
+          "at": [
+            "permission",
+            "edit",
+            ".gitlab-ci.yml"
+          ],
+          "is": "ask",
+          "say": "ask edit of .gitlab-ci.yml"
+        },
+        {
+          "at": [
+            "permission",
+            "edit",
+            "bitbucket-pipelines.yml"
+          ],
+          "is": "ask",
+          "say": "ask edit of bitbucket-pipelines.yml"
+        },
+        {
+          "at": [
+            "permission",
+            "edit",
+            "Jenkinsfile"
+          ],
+          "is": "ask",
+          "say": "ask edit of Jenkinsfile"
+        },
+        {
+          "at": [
+            "permission",
+            "edit",
+            "kilo.jsonc"
+          ],
+          "is": "ask",
+          "say": "ask edit of kilo.jsonc"
+        },
+        {
+          "at": [
+            "permission",
+            "read",
+            ".env"
+          ],
+          "is": "deny",
+          "say": "deny read of .env"
+        },
+        {
+          "at": [
+            "permission",
+            "read",
+            ".env.local"
+          ],
+          "is": "deny",
+          "say": "deny read of .env.local"
+        },
+        {
+          "at": [
+            "permission",
+            "read",
+            "secrets/**"
+          ],
+          "is": "deny",
+          "say": "deny read of secrets/**"
+        }
+      ]
+    }
+  }
+}

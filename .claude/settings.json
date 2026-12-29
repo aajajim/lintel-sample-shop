@@ -1,0 +1,42 @@
+{
+  "permissions": {
+    "deny": [
+      "Edit(./.lintel/**)",
+      "Read(./.env)",
+      "Read(./.env.local)",
+      "Read(./secrets/**)",
+      "Bash(git commit *--no-verify*)"
+    ],
+    "ask": [
+      "Edit(./.github/workflows/**)",
+      "Edit(./.gitlab-ci.yml)",
+      "Edit(./bitbucket-pipelines.yml)",
+      "Edit(./Jenkinsfile)",
+      "Edit(./.claude/settings.json)"
+    ]
+  },
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python \"$CLAUDE_PROJECT_DIR/.lintel/tools/stop_check.py\"",
+            "timeout": 900
+          }
+        ]
+      }
+    ],
+    "SubagentStop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python \"$CLAUDE_PROJECT_DIR/.lintel/tools/stop_check.py\"",
+            "timeout": 900
+          }
+        ]
+      }
+    ]
+  }
+}

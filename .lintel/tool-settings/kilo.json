@@ -1,0 +1,20 @@
+{
+  "$schema": "https://app.kilo.ai/config.json",
+  "permission": {
+    "edit": {
+      "*": "allow",
+      ".lintel/**": "deny",
+      ".github/workflows/**": "ask",
+      ".gitlab-ci.yml": "ask",
+      "bitbucket-pipelines.yml": "ask",
+      "Jenkinsfile": "ask",
+      "kilo.jsonc": "ask"
+    },
+    "read": {
+      "*": "allow",
+      ".env": "deny",
+      ".env.local": "deny",
+      "secrets/**": "deny"
+    }
+  }
+}
